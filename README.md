@@ -72,7 +72,7 @@ For one axis inside a window of $W = 36$ samples $x_1 \dots x_W$, with $\Delta x
 
 - mean $\mu = \frac{1}{W}\sum_j x_j$
 - standard deviation $\sigma = \sqrt{\frac{1}{W-1}\sum_j (x_j-\mu)^2}$
-- frozen fraction $z = \frac{1}{W-1}\,\#\{j : |\Delta x_j| < 10^{-6}\}$
+- frozen fraction $z = \frac{N_0}{W-1}$, where $N_0$ is the number of samples whose change $|\Delta x_j|$ is below $10^{-6}$ (the value did not change)
 - maximum jump $J = \max_j |\Delta x_j|$
 
 Attitude residual for roll (pitch and yaw are the same), for a window from $t_s$ to $t_e$ lasting $T_w$:
